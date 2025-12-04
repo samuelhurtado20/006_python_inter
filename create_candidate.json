@@ -1,0 +1,142 @@
+
+[
+{
+  "address1": "789 Pine St",
+  "address2": "Apt 4B",
+  "alternateemail": "jane.doe.alt@example.com",
+  "cellphone": "+15551234567",
+  "city": "San Francisco",
+  "countryid": "USA",
+  "currentsalary": 95000,
+  "currentsalaryunit": "monthly",
+  "educations": [
+    {
+      "degree": "Master of Science",
+      "major": "Computer Science",
+      "school": "Stanford University",
+      "year": 2021
+    },
+    {
+      "degree": "Bachelor of Engineering",
+      "major": "Software Engineering",
+      "school": "Tech University",
+      "year": 2019
+    }
+  ],
+  "email": "jane.doe@example.com",
+  "enddate": "2026-06-30",
+  "fax": "+15559876543",
+  "firstName": "Jane",
+  "homephone": "+15555551212",
+  "lastName": "Doe",
+  "narrative": "Experienced AI Software Engineer with expertise in natural language processing and cloud deployment. Seeking a challenging role to leverage skills in MLOps and deep learning models.",
+  "owner": 101,
+  "preferredsalary": 110000,
+  "preferredsalaryunit": "monthly",
+  "professionsSpecialties": {
+    "professions": {
+      "Software Engineer": [
+        1,
+        5,
+        10
+      ]
+    }
+  },
+  "resumeSource": 5,
+  "startdate": "2023-01-15",
+  "state": "CA",
+  "titleskillcertification": "Certified AWS Developer",
+  "titleskillcertifications": [
+    {
+      "endDate": "2024-05-10",
+      "startDate": "2023-05-10",
+      "titleskillcertification": "AWS Certified Developer – Associate",
+      "years": 1
+    },
+    {
+      "endDate": "2025-01-01",
+      "startDate": "2024-01-01",
+      "titleskillcertification": "Python Advanced Certification",
+      "years": 1
+    }
+  ],
+  "userfields": [
+    {
+      "userfieldId": 4,
+      "userfieldValue": "Prefers remote work"
+    },
+    {
+      "userfieldId": 9,
+      "userfieldValue": "Fluency in Spanish"
+    }
+  ],
+  "workphone": "+15554443333",
+  "years": 4,
+  "zipCode": "94107"
+},
+
+
+
+{
+  "address1": "789 Pine St",
+  "address2": "Apt 4B",
+  "alternateemail": "jane.doe.alt@example.com",
+  "cellphone": "+15551234567",
+  "city": "San Francisco",
+  "countryid": "USA",
+  "currentsalary": 95000,
+  "currentsalaryunit": "monthly",
+  "educations": [
+    {
+      "degree": "Master of Science",
+      "major": "Computer Science",
+      "school": "Stanford University",
+      "year": 2021
+    },
+    {
+      "degree": "Bachelor of Engineering",
+      "major": "Software Engineering",
+      "school": "Tech University",
+      "year": 2019
+    }
+  ],
+  "email": "jane.doe@example.com",
+  "enddate": "2026-06-30",
+  "fax": "+15559876543",
+  "firstName": "Jane",
+  "homephone": "+15555551212",
+  "lastName": "Doe",
+  "narrative": "Experienced AI Software Engineer with expertise in natural language processing and cloud deployment. Seeking a challenging role to leverage skills in MLOps and deep learning models.",
+  "owner": 101,
+  "preferredsalary": 110000,
+  "preferredsalaryunit": "monthly",
+  "professionsSpecialties": {
+    "professions": {
+    }
+  },
+  "resumeSource": 5,
+  "startdate": "2023-01-15",
+  "state": "CA",
+  "titleskillcertification": "Certified AWS Developer",
+  "titleskillcertifications": [
+    {
+      "endDate": "2024-05-10",
+      "startDate": "2023-05-10",
+      "titleskillcertification": "AWS Certified Developer – Associate",
+      "years": 1
+    },
+    {
+      "endDate": "2025-01-01",
+      "startDate": "2024-01-01",
+      "titleskillcertification": "Python Advanced Certification",
+      "years": 1
+    }
+  ],
+  "workphone": "+15554443333",
+  "years": 4,
+  "zipCode": "94107"
+}
+
+
+
+]

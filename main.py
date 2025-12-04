@@ -25,3 +25,25 @@ sum_numbers(1, 2, 3)
 # 8501103348584
 # candidate created id
 # 8501103348584
+import datetime; 
+mi_fecha = datetime.datetime(2024, 12, 5, 10); 
+print(f'Fecha: {mi_fecha:%A, %d de %B}')
+
+
+# 🧩 PASO 1
+# Abre el Bloc de notas en tu computadora.
+# 🧩 PASO 2
+# Copia este texto tal cual:
+#  <html>
+#  <body>
+#      <h1>AQUI VA TU NOMBRE 😎</h1>
+#  </body>
+#  </html>
+# 🧩 PASO 3
+# Cambia “AQUI VA TU NOMBRE 😎” por tu nombre de verdad.
+# 🧩 PASO 4
+# Guarda el archivo así:
+# 📁 Nombre: index.html
+# 📄 Tipo: “Todos los archivos”
+# 🧩 PASO 5
+# Busca el archivo y dale doble clic.
